@@ -34,6 +34,80 @@
   </header>
 
 <script src="script.js"></script>
+  <main class="page">
+    <section class="kpi-grid">
+      <article class="kpi-card">
+        <span>ROVER ONLINE</span>
+        <H2 id="online count">6/6</H2>
+        <P>Active ROVER UNITS</P>
+      </article>
+
+      <article class="kpi-card">
+        <span>AVERAGE BATTERY</span>
+        <H2 id="battery">66%</H2>
+        <P>Fleet battery level</P>
+      </article>
+
+
+      <article class="kpi-card">
+        <span>OPEN Alerts</span>
+        <H2 id="alerts">1</H2>
+        <P>Require attention</P>
+      </article>
+
+      <article class="kpi-card">
+        <span>DISTANCE TODAY</span>
+        <H2 id="distance">13.6KM</H2>
+        <P>Total Simulated distance</P>
+      </article>
+
+
+    </section>
+  </main>
+
+
+  <!--Dashboard-->
+
+  <section id="dashboard" class="section-heading">
+        <div>
+            <h2>Fleet Overview</h2>
+            <p>Monitor all campus rover activities.</p>
+        </div>
+   <span class="live-tag">● LIVE MONITORING</span>
+
+</section>
+
+<section class="panel" id="fleet">
+ <div class="panel-title">
+  <div>
+   <h2>Fleet Management</h2>
+   <p>Campus rover information</p>
+  </div>
+<!-- Allows searching rovers by ID or zone -->
+  <input type="search" id="rover-search" placeholder="Search rover or zone...">
+ </div>
+<!-- Scrollable rover information table -->
+ <div class="table-container">
+  <table>
+   <thead>
+    <tr>
+     <th>Rover ID</th>
+     <th>Zone</th>
+     <th>Status</th>
+     <th>Battery</th>
+     <th>Temperature</th>
+     <th>Sonar Distance</th>
+     <th>Speed</th>
+    </tr>
+   </thead>
+<!-- JavaScript dynamically inserts rover records here -->
+   <tbody id="fleet-body">
+
+   </tbody>
+  </table>
+ </div>
+ <p class="table-note"> Select a rover row to view its sensor readings and telemetry history. </p>
+</section>
 
 </body>
 </html>

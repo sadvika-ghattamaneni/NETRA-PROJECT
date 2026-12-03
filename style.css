@@ -1,44 +1,325 @@
-*{
+
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
-html{
+
+html {
     scroll-behavior: smooth;
 }
-body{
+
+body {
     background: #08111f;
     color: #edf4ff;
     font-family: Arial, Helvetica, sans-serif;
     min-height: 100vh;
 }
-button,input,select{
+
+button,
+input,
+select {
     font-family: inherit;
 }
-button{
+
+/* BUTTON */
+button {
     background-color: #287ee8;
-    border: 0;
-    color:white;
+    border: none;
+    color: white;
     padding: 12px 20px;
     cursor: pointer;
     font-weight: bold;
     border-radius: 10px;
+    font-size: 13px;
+    text-transform: uppercase;
 }
-button:hover{
+
+button:hover {
     background-color: #1765c3;
 }
-.topbar{
-    min-height: 80px;
-    display:flex;
+
+/* HEADER */
+.topbar {
+    min-height: 76px;
+    display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    padding: 20px;
+    padding: 10px 18px;
     background: #111f34;
-    border-bottom:2px solid #1765c3;
+    border-bottom: 2px solid #1c2b40;
 }
-.brand{
+
+/* BRAND */
+.brand {
     display: flex;
     align-items: center;
     gap: 12px;
+}
+
+.brand-logo {
+    width: 49px;
+    height: 49px;
+    background: #287ee8;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.brand h1 {
+    font-size: 30px;
+    letter-spacing: 8px;
+    color: #5b9df5;
+}
+
+.brand p {
+    font-size: 9px;
+    color: #9aabc3;
+    margin-top: 2px;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #69a5ff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* HEADER RIGHT */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 11px;
+    color: #46d6a0;
+}
+
+.online-dot {
+    width: 9px;
+    height: 9px;
+    background: #39d6a0;
+    border-radius: 50%;
+}
+
+.header-right strong {
+    color: white;
+    font-size: 11px;
+    margin-left: 10px;
+    white-space: nowrap;
+}
+
+/* DISPATCH BUTTON */
+#dispatch {
+    white-space: nowrap;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 850px) {
+    .topbar {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .topbar {
+        justify-content: center;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .header-right {
+        justify-content: center;
+    }
+}
+
+.page{
+    padding:35px 5%;
+}
+
+.page p{
+    color: #91a8c9;
+}
+.kpi-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.kpi-card{
+    background-color: #14243a;
+    border:1px solid #2a4262;
+    border-radius:12px;
+    padding: 20px;
+}
+.kpi-card:hover{
+    border:#438cff;
+    transform: translateY(-13px)
+}
+.kpi-card span{
+    color:#91a8c5;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+.kpi-card h2{
+    color:#54a5ff;
+    margin: 14px 8px;
+    font-size: 25px;
+}
+.kpi-card p{
+    color:#91a8c5;
+    margin: 4px;
+    font-size: 12px;
+}
+
+.section-heading
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.section-heading h2
+{
+     font-size: 26px;
+     margin-bottom: 8px;
+}
+.section-heading p
+{
+  color: #91a8c5;
+}
+.live-tag
+{
+    color: #39d6a0;
+    background: #12382f;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+.panel
+{
+    padding: 22px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+ 
+/* Panel heading arrangement */
+.panel-title
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+/* Panel titles */
+    .panel-title h2, .panel h2
+{
+font-size: 17px;
+margin-bottom: 7px;
+}
+/* Panel descriptions */
+    .panel-title p
+{
+    color: #91a8c5;
+    font-size: 12px;
+}
+/* Search input and telemetry dropdown */
+#rover-search, .metric-heading select
+{
+        background: #0b1627;
+        border: 1px solid #2a4262;
+        color: white;
+        padding: 10px;
+        border-radius: 7px;
+}
+/* Allows the table to scroll horizontally on smaller screens */
+.table-container
+{
+    width: 100%;
+    overflow-x: auto;
+}
+/* Rover table layout */
+table
+{
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+/* Table cell spacing and borders */
+th, td
+{
+        padding: 14px 12px;
+        border-bottom: 1px solid #2a4262;
+        text-align: left;
+        font-size: 12px;
+}
+/* Table column headings */
+th
+{
+        color: #91a8c5;
+        font-size: 10px;
+        letter-spacing: 1px;
+}
+ /* Table data */
+td
+{
+     color: #dce8f8;
+}
+/* Makes rover rows clickable */
+tbody tr
+{
+    cursor: pointer;
+}
+/* Highlights a row when hovered */
+tbody tr:hover
+{
+    background: #1b304b;
+}
+/* Highlights the currently selected rover */
+tbody tr.selected-row
+{
+    background: #254568;
+    outline: 1px solid #438cff;
+}
+/* Shows rover status in green */
+tbody td:nth-child(3)
+{
+    color: #39d6a0;
+    font-weight: bold;
+}
+/* Information displayed below the table and chart */
+.table-note, .metric-note
+{
+    color: #91a8c5;
+    font-size: 12px;
+    margin-top: 12px;
 }
